@@ -1,0 +1,14 @@
+{
+    "name": "SparkyGames.StringLocalization",
+    "rootNamespace": "SparkyGames.StringLocalization",
+    "references": [],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
